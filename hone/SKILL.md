@@ -17,7 +17,7 @@ and by then they have paid.
 
 ## What this skill owns, and what it does not
 
-**Owns — craft.** Whether a sentence is *weak*: the one test, the nine principles, the 22
+**Owns — craft.** Whether a sentence is *weak*: the one test, the nine principles, the
 generated-prose defects, heading and figure craft, rhythm, em-dash density, register.
 
 **Does not own — brand.** Whether a sentence is *wrong*: locked statements, own/retire/never
