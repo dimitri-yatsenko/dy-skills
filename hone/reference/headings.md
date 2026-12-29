@@ -128,7 +128,7 @@ fragment that wandered into the title slot.
 | Dangling clause | States the topic |
 |---|---|
 | "What a research workflow is written in" | **A formal language for research workflows** |
-| "What a written-down workflow looks like" | **A workflow, written down** |
+| "What a written-down workflow looks like" | **An example workflow** |
 | "How the foundation relates to what you already run" | **The foundation among the systems you already run** |
 
 The tell is usually a heading that **ends on a preposition** or opens on a wh-word and never
@@ -155,7 +155,7 @@ six.
 | Asserts a sub-claim | Covers the section |
 |---|---|
 | "Every approach so far equips the model" | **The next generation of model grounding** |
-| "The middle of the loop goes unwritten" | **Building learning into the operational cycle** |
+| "The middle of the loop goes unwritten" | **The operational cycle** |
 | "A figure in a deck is an orphan" | **What the dependencies compute** |
 
 **The test: read the heading, then list what the section actually contains.** If the heading's
